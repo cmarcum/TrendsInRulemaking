@@ -66,8 +66,10 @@ ACF-2026-0562,ACF,Reforming Federal Reporting and Assessments in Child Welfare
 ACF-2026-0595,ACF,Reducing Federal Burden for Head Start Programs
 ACF-2026-0628,ACF,Reducing Bureaucracy and Burden for Block Grants
 ACF-2026-0661,ACF,Reducing Bureaucracy and Burden for the Repatriation of Mentally Ill Nationals
+ACF-2026-0695,ACF,Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)
 ACF-2026-0793,ACF,Further Reducing Bureaucracy and Burden in Part 1370
 ACF-2026-0826,ACF,Further Reducing Bureaucracy and Burden from the Administration for Native Americans
+ACF-2026-0925,ACF,Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)
 ACF-2026-0958,ACF,Ensuring Program Integrity for Head Start Programs
 ACF-2026-1057,ACF,Increasing the Limit for Nonrecurring Adoption Expenses
 ACF_FRDOC_0001,ACF,Recently Posted ACF Rules and Notices.
@@ -9524,6 +9526,8 @@ EBSA-2026-0331,EBSA,Electronic Disclosure by Group Health Plans Under ERISA
 EBSA-2026-0397,EBSA,QPAM Re-eligibility Options After Disqualification (QROAD) Class Prohibited Transaction Exemption (Z-RIN 1210-ZA37)
 EBSA-2026-0430,EBSA,QPAM Re-Eligibility Options After Disqualification (QROAD) Class Prohibited Transaction Exemption
 EBSA-2026-0463,EBSA,Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights
+EBSA-2026-0529,EBSA,Association Health Plans under ERISA
+EBSA-2026-0562,EBSA,Exemption for Relationship Banking and Brokerage
 EBSA_FRDOC_0001,EBSA,Recently Posted EBSA Rules and Notices.
 ECAB-2008-0001,ECAB,Rules of Procedure
 ED-2007-OCFO-0132,ED,Direct Grant Programs
@@ -14902,6 +14906,7 @@ EPA-HQ-OPP-2026-1818,EPA,Sulfoxaflor; tolerance on pistachio
 EPA-HQ-OPP-2026-3169,EPA,Florylpicoxamid; tolerances for residues.
 EPA-HQ-OPP-2026-3599,EPA,Fenpropathrin New Uses on Raw Agricultural Commodities
 EPA-HQ-OPP-2026-4423,EPA,Pesticide New Use of Aminoethoxyvinylglycine hydrochloride (AVG HCl) on Almonds
+EPA-HQ-OPP-2026-8812,EPA,Extension of Tolerances for Emergency Exemptions; Multiple Chemicals
 EPA-HQ-OPPT-2002-0006,EPA,Acrylamide and N-Methylolacrylamide Grouts: Withdrawal of Proposed Ban
 EPA-HQ-OPPT-2002-0010,EPA,"Perfluoroalkyl Sulfonates, Proposed Significant New Use Rule; Extension Of Comment Period"
 EPA-HQ-OPPT-2002-0013,EPA,Polychlorinated Biphenyls: Manufacturing (Import) Exemptions
@@ -15348,13 +15353,13 @@ EPA-HQ-OW-2016-0569,EPA,Credit Assistance for Water Infrastructure Projects
 EPA-HQ-OW-2016-0694,EPA,Aquatic Life Criteria for Aluminum in Oregon
 EPA-HQ-OW-2017-0010,EPA,Numeric Nutrient Criteria for Missouri Lakes and Reservoirs
 EPA-HQ-OW-2017-0203,EPA,Definition of “Waters of the United States” – Recodification of Pre-Existing Rules
-EPA-HQ-OW-2017-0299,EPA,Maximum Contaminant Level Goals and National Primary Drinking Water Regulations for Lead and Copper 
+EPA-HQ-OW-2017-0299,EPA,Maximum Contaminant Level Goals and National Primary Drinking Water Regulations for Lead and Copper
 EPA-HQ-OW-2017-0300,EPA,National Primary Drinking Water Regulations: Lead and Copper Rule Revisions
 EPA-HQ-OW-2017-0303,EPA,"Withdrawal of Certain Federal Water Quality Criteria Applicable to California: Lead, Chlorodibromomethane, and Dichlorobromomethane"
 EPA-HQ-OW-2017-0584,EPA,Idaho Voluntary Transfer of Primacy of the Class II Underground Injection Control Program to the Environmental Protection Agency
 EPA-HQ-OW-2017-0644,EPA,Definition of “Waters of the United States” – Addition of an Applicability Date to 2015 Clean Water Rule
 EPA-HQ-OW-2018-0056,EPA,Federal Selenium Criteria for Aquatic Life and Aquatic-Dependent Wildlife Applicable to California
-EPA-HQ-OW-2018-0149,EPA,Revised Definition of “Waters of the United States” 
+EPA-HQ-OW-2018-0149,EPA,Revised Definition of “Waters of the United States”
 EPA-HQ-OW-2018-0293,EPA,Updates to eReporting Rule Data Elements to Reflect MS4 General Permit Remand Rule
 EPA-HQ-OW-2018-0420,EPA,Peak Flows Management Rule
 EPA-HQ-OW-2018-0558,EPA,Expedited Approval of Alternative Test Procedures for the Analysis of Contaminants Under the Safe Drinking Water Act; Analysis and Sampling Procedures
@@ -18624,6 +18629,7 @@ EPA-R03-OAR-2026-4522,EPA,Approval and Promulgation of State Air Quality Plans f
 EPA-R03-OAR-2026-4951,EPA,Air Plan Approval; Virginia; Revision to Minor New Source Review Permit Exemptions
 EPA-R03-OAR-2026-5021,EPA,Approval and Promulgation of Delegation of Authority for Designated Facilities and Pollutants; Allegheny County; Delegation of Authority of the Federal Plan for Existing Municipal Solid Waste Landfills
 EPA-R03-OAR-2026-6205,EPA,Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; West Virginia; Negative Declarations for Existing Large Municipal Waste Combustors and Other Solid Waste Incinerators
+EPA-R03-OAR-2026-8086,EPA,Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees
 EPA-R03-RCRA-2006-0381,EPA,Virginia:  Final Authorization of the State Hazardous Waste Management Program
 EPA-R03-RCRA-2010-0132,EPA,"Virginia- RCRA Delisting for Babcock and Wilcox Nuclear Operations Group, Inc. (B&W NOG) Mt. Athos facility near Lynchburg, Virginia. "
 EPA-R03-RCRA-2012-0294,EPA,Virginia- Final Authorization of State Hazardous Waste Management Program Revision V
@@ -20484,6 +20490,7 @@ EPA-R06-OAR-2025-2270,EPA,"OK047 Oklahoma Revised Certification of Transport Pro
 SO2 NAAQS under Clean Air Act Section 110(a)(2) submitted to EPA May 28, 2021 (OK-78)"
 EPA-R06-OAR-2025-2301,EPA,"TX264 Texas Collin County Lead Second 10-Year Maintenance Plan, as adopted by TCEQ September 10, 2025, Texas Project No. 2024-042-SIP-NR, submitted to EPA September 25, 2025 (TX-476)"
 EPA-R06-OAR-2026-0233,EPA,"LA073 Louisiana 40 CFR Part 62 111(d) Emission Guidelines for Existing Sources Negative Declaration for Other Solid Waste Incinerators (OSWI), submitted to EPA November 3, 2025 (LA-157)"
+EPA-R06-OAR-2026-10726,EPA,"NM094 Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units"
 EPA-R06-OAR-2026-2080,EPA,"OK048 Oklahoma Regional Haze SIP Planning Period 1 Revision 2, submitted to EPA March 11, 2026 (OK-81)"
 EPA-R06-OAR-2026-2878,EPA,"TX269 Revisions to the Texas State Implementation Plan for Concrete Batch Plant Standard Permit submitted April 2, 2026"
 EPA-R06-OAR-2026-3301,EPA,"TX270 Texas Revisions to 30 TAC Chapter 39 and 55, RE: Updates to Public Participation Rules to Implement Sunset Legislation submitted to EPA April 14, 2026 (TX-481, 39-ZA , 55-M)"
@@ -22094,6 +22101,7 @@ EPA-R09-OAR-2022-0955,EPA,Approval of Implementation Plans for Air Quality Plann
 EPA-R09-OAR-2022-0957,EPA,"Partial Approval, Conditional Approval, and Partial Disapproval of Air Quality State Implementation Plans; Nevada; Infrastructure Requirements for the 2015 Ozone Standard"
 EPA-R09-OAR-2022-0962,EPA,Finding of Failure to Submit State Implementation Plan Revisions Required Under Clean Air Act Section 185; California; Sacramento Metro Area
 EPA-R09-OAR-2022-0972,EPA,Second 10-Year Maintenance Plan for the Coso Junction PM10 Planning Area; California
+EPA-R09-OAR-2022-0979,EPA,Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard
 EPA-R09-OAR-2023-0035,EPA,"Finding of Failure to Attain the 1987 24-Hour PM10 Standards; Pinal County, Arizona"
 EPA-R09-OAR-2023-0036,EPA,Air Plan Revisions; California; Sacramento Metropolitan Air Quality Management District
 EPA-R09-OAR-2023-0054,EPA,Approval and Promulgation of Implementation Plans; Arizona; Revisions to the Cleaner Burning Gasoline Program
@@ -22210,6 +22218,7 @@ EPA-R09-OAR-2026-3400,EPA,"Approval and Promulgation of Implementation Plans; Ca
 EPA-R09-OAR-2026-3664,EPA,South Coast 2012 PM2.5 188(e)
 EPA-R09-OAR-2026-3665,EPA,San Joaquin Valley 2012 PM2.5 188(e)
 EPA-R09-OAR-2026-3797,EPA,Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard
+EPA-R09-OAR-2026-4456,EPA,Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe
 EPA-R09-OAR-2026-4489,EPA,Air Quality Plan; California; Mojave Desert Air Quality Management District; Rescissions of Outdated Requirements within Riverside County
 EPA-R09-OAR-2026-4654,EPA,Air Quality Plan; Arizona; Maricopa County Air Quality Department; New Source Review; Emission Reduction Credits - Rule 204
 EPA-R09-OAR-2026-4885,EPA,Clean Data Determination; 1997 8-hour Ozone Standards; California; Sacramento Metro Area
@@ -41192,6 +41201,7 @@ FAA-2026-15291,FAA,2026-NM-XXXX
 FAA-2026-15292,FAA,2026-NM-XXXX
 FAA-2026-15293,FAA,2026-NM-XXXX
 FAA-2026-15294,FAA,2026-NM-XXXX
+FAA-2026-15295,FAA,2026-NM-XXXX
 FAA-2026-15296,FAA,2026-NM-XXXX
 FAA-2026-15297,FAA,2026-NM-XXXX
 FAA-2026-15298,FAA,2026-NM-XXXX
@@ -41202,8 +41212,10 @@ FAA-2026-15303,FAA,2026-NM-XXXX
 FAA-2026-15304,FAA,2026-NM-XXXX
 FAA-2026-15314,FAA,2026-NM-XXX
 FAA-2026-15315,FAA,2026-NM-XXX
+FAA-2026-15319,FAA,2026-NM-XXX
 FAA-2026-15412,FAA,"Amend the class D and E airspace at multiple airports in Minneapolis, MN,
 and St. Paul, MN (26-AGL-21)"
+FAA-2026-15486,FAA,"Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-583; Eastern United States"
 FAA-2026-1585,FAA,"Special Conditions: Skyryse, Robinson Helicopter Company Model R66 Helicopter; Control Margin Awareness"
 FAA-2026-16138,FAA,"26-AEA-18, Wrightstown, NJ (WRI)"
 FAA-2026-1621,FAA,"Amendment of Very High Frequency Omnidirectional Range Federal Airways V-108 in the vicinity of Concord, California (25-AWP-149)"
@@ -42524,6 +42536,7 @@ FDA-2026-N-12256,FDA,Medical Devices; Radiology Devices; Classification of the P
 FDA-2026-N-12384,FDA,Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System with Artificial Intelligence Algorithm
 FDA-2026-N-12385,FDA,Medical Devices; Anesthesiology Devices; Classification of the Over-the-Counter Device to Assess Risk of Sleep Apnea
 FDA-2026-N-12508,FDA,Hematology and Pathology Devices; Reclassification of Immunohistochemistry Test Systems for Use with a Corresponding Approved Oncology Therapeutic Product
+FDA-2026-N-14105,FDA,Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products
 FDA-2026-N-14390,FDA,Medical Devices; General and Plastic Surgery Devices; Classification of the Table Mounted Miniaturized Electromechanical Surgical System
 FDA-2026-N-14391,FDA,Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density
 FDA-2026-N-14392,FDA,Medical Devices; Hematology and Pathology Devices; Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate
@@ -42534,6 +42547,8 @@ FDA-2026-N-14473,FDA,Medical Devices; Orthopedic Devices; Classification of the 
 FDA-2026-N-14474,FDA,Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery
 FDA-2026-N-14476,FDA,Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device to Aid in the Prediction or Diagnosis of Sepsis
 FDA-2026-N-14787,FDA,Medical Devices; Dental Devices; Classification of the Dental Image Analyzer
+FDA-2026-N-14788,FDA,"Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 Motif, Member 13) Activity Test System"
+FDA-2026-N-14792,FDA,Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device
 FDA-2026-N-2886,FDA,Modification of certain terminology in Title 21
 FDA-2026-N-2887,FDA,Medical Devices; Orthopedic Devices; Classification of the Manual Surgical Instrument for Appropriate Patient Selection for Orthopedic Implant
 FDA-2026-N-2959,FDA,"Medical Devices; Ear, Nose, and Throat Devices; Classification of the Transcutaneous Electrical Nerve Stimulator for the Relief of Congestion"
@@ -43231,7 +43246,9 @@ FNA-2026-0496,FNA,Supplemental Nutrition Assistance Program: Electronic Benefits
 FNA-2026-0595,FNA,"Special Supplemental Nutrition Program for Women, Infants, and Children (WIC): Online Ordering and Transactions and Food Delivery Revisions to Meet the Needs of a Modern, Data-Driven Program"
 FNA-2026-0628,FNA,Modification to Work Requirements for Able-Bodied Adults
 FNA-2026-0661,FNA,Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility
+FNA-2026-0727,FNA,Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)
 FNA-2026-0859,FNA,Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans
+FNA-2026-0892,FNA,Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans
 FNA_FRDOC_0001,FNA,Recently Posted FNA Rules and Notices.
 FNS-2005-0001,FNS,"Special Supplemental Nutrition Program for Women, Infants and Children (WIC): Miscellaneous Vendor-Related Provisions"
 FNS-2005-0002,FNS,School Food Safety Inspections
@@ -43637,6 +43654,14 @@ FRA-2025-0133,FRA,Miscellaneous Revisions to the Qualification and Certification
 FRA-2025-0786,FRA,High-Speed Train Noise Emission Standards
 FRA-2026-2014,FRA,Qualification and Certification of Locomotive Engineers and Conductors; English Language Proficiency and Other Requirements
 FRA-2026-3235,FRA,Litigation Protections for System Safety Program and Risk Reduction Program Information
+FRA-2026-3334,FRA,Rail Seat Deterioration Inspection Requirements
+FRA-2026-3335,FRA,Updating Docket Clerk Address and Other Miscellaneous Revisions
+FRA-2026-3336,FRA,Amendments to the Statement of Agency Policy and Certain Railroad Safety Regulations to Codify Longstanding Waivers for Shared Use of Rail Fixed Guideway Systems that Feature Temporal Separation
+FRA-2026-3337,FRA,Amendments to the Statement of Agency Policy and Certain Railroad Safety Regulations to Codify Longstanding Waivers for Shared Use of Rail Fixed Guideway Systems that Feature Temporal Separation
+FRA-2026-3338,FRA,Substantive Hours of Service Requirements for Train Employees Engaged in Commuter or Intercity Rail Passenger Transportation: Removal of Requirement to Perform a Work Schedule Analysis
+FRA-2026-3339,FRA,Amendments to Signal and Train Control Rules to Codify Longstanding Waiver
+FRA-2026-3340,FRA,Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers
+FRA-2026-3341,FRA,Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement
 FRA_FRDOC_0001,FRA,Recently Posted FRA Rules and Notices.
 FRTIB-2005-0003,FRTIB,In-Service Hardship Withdrawals From the Thrift Savings Plan
 FRTIB-2006-0001,FRTIB,In-Service Hardship Withdrawals From the Thrift Savings Plan
@@ -48815,6 +48840,7 @@ MARAD_FRDOC_0001,MARAD,Recently Posted MARAD Rules and Notices.
 MBDA-2024-0004,MBDA,Request for Public Comment on MBDA Information Clearinghouse
 MBDA_FRDOC_0001,MBDA,Recently Posted MBDA Rules and Notices.
 MMA-2026-0166,MMA,Oil and Gas and Sulfur Operations in the Outer Continental Shelf—Documents Incorporated by Reference
+MMA-2026-0174,MMA,Revisions to the Safety and Environmental Management Systems Regulations
 MMA_FRDOC_0001,MMA,Recently Posted MMA Rules and Notices.
 MMS-2007-MRM-0077,MMS,Indian Oil Valuation
 MMS-2007-OMM-0059,MMS,AD11 Pipelines and Pipeline Rights-of-Way
@@ -55834,6 +55860,7 @@ NOAA-NMFS-2026-0430,NOAA,Fisheries of the Northeastern United States; Mid-Atlant
 NOAA-NMFS-2026-0463,NOAA,Amendment 129 to the Fishery Management Plan for Groundfish of the Bering Sea and Aleutian Islands Management Area; Amendment 58 to the Fishery Management Plan for Bering Sea Aleutian Islands King and Tanner Crabs; Economic Data Reporting Requirements Removal; Fisheries of the Exclusive Economic Zone off Alaska;
 NOAA-NMFS-2026-0562,NOAA,Fisheries of the Exclusive Economic Zone Off Alaska; Cook Inlet; Proposed 2026 Harvest Specifications for Salmon
 NOAA-NMFS-2026-0661,NOAA,Reef Fish Fishery of the Gulf of America; Amendment 58B
+NOAA-NMFS-2026-0694,NOAA,NEFMC Essential Fish Habitat 2025 Designations Framework Adjustment
 NOAA-NMFS-2026-0727,NOAA,Abbreviated Framework Amendment 5 to the Fishery Management Plan for the Snapper Grouper Fishery of the South Atlantic Region
 NOAA-NMFS-2026-0793,NOAA,"Fisheries of the Northeastern United States; Framework Adjustment 17 to the Mackerel, Squid, and Butterfish Fishery Management Plan"
 NOAA-NMFS-2026-0794,NOAA,Framework 14 to the Fishery Management Plan for the Coastal Migratory Pelagic Resources of the Gulf and Atlantic Region Modifications to Spanish Mackerel Catch Limits in the Gulf of America
@@ -60463,6 +60490,7 @@ SSA-2025-0033,SSA,Extension of Expiration Dates for Thirteen Body System Listing
 SSA-2025-0189,SSA,Obsolete regulations addressing drug addiction and alcoholism under titles II and XVI of the Social Security Act.
 SSA-2025-0420,SSA,Incorrect   Terminology in Regulatory Text; Technical Amendments Final Rule
 SSA-2026-0595,SSA,Regulation for Federal Financial Assistance
+SSA-2026-1123,SSA,Removal of Refugee Assistance from Consideration for Determinations of Public Assistance Household
 SSA_FRDOC_0001,SSA,Temporary Docket for the FR Feed
 SWPA_FRDOC_0001,SWPA,Recently Posted SWPA Rules and Notices.
 TRAIN-2019-0130,TRAIN,Bulk Extract and Deduplication- HG
@@ -73632,6 +73660,7 @@ USCG-2026-0881,USCG,Special Local Regulations; Marine Events Within the Coast Gu
 USCG-2026-0882,USCG,"Safety Zone; Sandusky Bay, Lakeside, OH"
 USCG-2026-0883,USCG,"Safety Zone; North Atlantic Ocean, Virginia Beach, VA"
 USCG-2026-0885,USCG,Safety Zones; Annual Events Requiring Safety Zones in the Captain of the Port Lake Michigan Zone
+USCG-2026-0886,USCG,Exemption Permit for the M/V REMOTE SUPPLIER
 USCG-2026-0889,USCG,"Drawbridge Operation Regulation; Bay St. Louis, Bay St. Louis, MS; Back Bay of Biloxi, Biloxi, MS; Pascagoula River, Pascagoula, MS; Three Mile Creek, Mobile, AL; Chickasaw Creek, Saraland, AL"
 USCG-2026-0892,USCG,Special Local Regulations; Marine Events Within the Captain of the Port Charleston
 USCG-2026-0893,USCG,Special Local Regulations; Marine Events Within the Captain of the Port Charleston
@@ -73792,20 +73821,25 @@ USCG-2026-1411,USCG,"Safety Zone; Pasquotank River Harbor, Elizabeth City, NC"
 USCG-2026-1412,USCG,"Safety Zone; Pasquotank River Harbor, Elizabeth City, NC"
 USCG-2026-1413,USCG,"Safety Zone; Missouri River, Mile Marker 377.5–378, Parkville, MO"
 USCG-2026-1414,USCG,"Special Local Regulations Northern California and Lake Tahoe Area Annual Fireworks Events; Sausalito Lighted Boat Parade Fireworks, Sausalito, CA"
+USCG-2026-1421,USCG,Southern California Annual Firework Events for the Los Angeles Long Beach Captain of the Port Zone
 USCG-2026-1425,USCG,"Safety Zone; Fireworks Display, Illinois River, Grafton, IL"
 USCG-2026-1453,USCG,"Safety Zone; Sandusky Bay, Sandusky, OH"
 USCG-2026-1454,USCG,Safety Zones; Annual Events in the Captain of the Port Detroit Zone- Sandusky New Year’s Eve Fireworks
 USCG-2026-1455,USCG,"Safety Zone; Brownsville Ship Channel, Brownsville, TX"
+USCG-2026-1457,USCG,"Safety Zone, Brandon Road Lock and Dam to Lake Michigan Including Des Plaines River, Chicago Sanitary and Ship Canal, Chicago River, and Calumet-Saganashkee Channel, Chicago, IL"
 USCG-2026-1459,USCG,Safety Zones; Annual Events in the Captain of the Port Eastern Great Lakes Zone
 USCG-2026-1460,USCG,"Security Zone; Ohio River, Cincinnati, OH"
 USCG-2026-1462,USCG,"Safety Zone; Fireworks Display, Ohio River Mile Marker 73 to 74, Wellsburg, WV"
 USCG-2026-1463,USCG,"Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA"
 USCG-2026-1464,USCG,"Safety Zone; Lake Michigan, Chicago, IL"
 USCG-2026-1469,USCG,"Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL"
+USCG-2026-1472,USCG,"Safety Zone; Lower Mississippi River, Natchez, MS"
 USCG-2026-1474,USCG,"Temporary Modification of Enforcement; Security Zone; West Zone, Palm Beach, FL"
 USCG-2026-1481,USCG,"Safety Zone; Downed Aircraft, San Juan Harbor; San Juan, PR"
 USCG-2026-1487,USCG,"Safety Zone; Gulf Intracoastal Waterway, Gulf Shores, AL"
 USCG-2026-1488,USCG,"Drawbridge Operation Regulation; Canaveral Barge Canal, Port Canaveral, FL"
+USCG-2026-1491,USCG,"Safety Zone; Gulf of America and South Bay, Starbase, TX"
+USCG-2026-1520,USCG,"Safety Zones; Fireworks Displays in the USCG East District—Philadelphia, PA"
 USCG_FRDOC_0001,USCG,Recently Posted USCG Rules and Notices.
 USCIS-2004-0001,USCIS,Unified Petitioning Requirement for the O and P Nonimmigrant Classifications
 USCIS-2004-0004,USCIS,Classification of Certain Scientists of the Commonwealth of Independent States of the Former Soviet Union and the Baltic States as Employment Based Immigrants
@@ -73932,6 +73966,7 @@ USCIS-2026-0463,USCIS,Agency Information Collection Activities; New Collection; 
 USCIS-2026-0496,USCIS,Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States
 USCIS-2026-0529,USCIS,Removing Deference to Prior USCIS Determinations of Eligibility
 USCIS-2026-0562,USCIS,Amending the Premium Processing Timeframe
+USCIS-2026-0595,USCIS,Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program
 USCIS_FRDOC_0001,USCIS,Recently Posted USCIS Rules and Notices.
 USC_FRDOC_0001,USC,Recently Posted USC Rules and Notices.
 USDA-2009-0004,USDA,Voluntary Labeling Program for Biobased Products
@@ -74891,10 +74926,14 @@ VA-2026-VBA-0034,VA,Providing a Minimum Evaluation for Bradycardia (2900-AS40)
 VA-2026-VBA-0067,VA,Evaluative Rating: Impact of Medication (AS49)
 VA-2026-VBA-0133,VA,Veteran Readiness and Employment Program: Improving Development and Delivery of Individualized Rehabilitation Plans (AS92)
 VA-2026-VBA-0232,VA,Processing Certain Veteran-Requested Veteran Readiness and Employment Benefit Changes Without Administrative Delays (AS93)
+VA-2026-VBA-0397,VA,Dole State and Tribal Outreach Grant Program (2900-AS68)
+VA-2026-VBA-0430,VA,Discontinuing Premium Collection from Policyholders on Certain National Service Life Insurance Policies (2900-AS98)
+VA-2026-VBA-0463,VA,Veteran Readiness and Employment Program: Update to Reduced Work Tolerance and Basic Eligibility Period (2900-AS94)
 VA-2026-VHA-0100,VA,State Home Care Agreements for State Home Medical Model Adult Day Health Care
 VA-2026-VHA-0166,VA,Expanding Access to State Prescription Drug Monitoring Programs (AS73)
 VA-2026-VHA-0265,VA,Grants for the Rural Veterans Coordination Pilot; Rescission (AS76)
 VA-2026-VHA-0364,VA,Rescission of Outdated Veterans Choice Program Regulations (AS32)
+VA-2026-VHA-0496,VA,Streamlining the Application Process for Grants for Adaptive Sports Programs for Disabled Veterans and Disabled Members of the Armed Forces (2900-AS64)
 VA_FRDOC_0001,VA,DO NOT USE THIS DOCKET IT IS THE FEDERAL REGISTER DOCUMENT FEED
 VETS-2006-0010,VETS,Annual Report From Federal Contractors
 VETS-2008-0008,VETS,Priority of Service for Covered Persons; Proposed Rule
@@ -74926,6 +74965,7 @@ WCPO-2020-0001,WCPO,"Longshore and Harbor Workers' Compensation Act: Electronic 
 WCPO-2023-0001,WCPO,Black Lung Benefits Act: Authorization of Self-Insurers Docket
 WCPO-2023-0021,WCPO,Longshore and Harbor Workers’ Compensation Act: Civil Money Penalties Procedures
 WCPO-2026-0529,WCPO,Black Lung Benefits Act: Authorization of Self-Insurers Docket
+WCPO-2026-0694,WCPO,Longshore and Harbor Workers' Compensation Act: Quality Standards for Hearing Loss Testing
 WCPO_FRDOC_0001,WCPO,Recently Posted WCPO Rules and Notices.
 WHD-2007-0001,WHD,"Child Labor Regulations, Orders and Statements of Interpretation, Advance Notice of Proposed Rulemaking and Request for Comments"
 WHD-2007-0002,WHD,"Child Labor Regulations, Orders and Statements of Intepretation, Notice of Proposed Rulemaking and Request for Comments"
